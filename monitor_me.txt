@@ -1,1 +1,2 @@
 This is the original text.
+Adding a new line to test automation.
